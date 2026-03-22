@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#D2BCEF"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/hint_message1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="56dp"
+        android:layout_marginBottom="28dp"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:text="@string/search_author" />
+
+    <Spinner
+        android:id="@+id/spinner_author"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:background="@color/white"
+        android:layout_marginBottom="28dp" />
+
+    <RadioGroup
+        android:id="@+id/year_filter_group"
+        android:layout_width="match_parent"
+        android:layout_height="205dp"
+        android:layout_marginBottom="120dp" />
+
+    <TextView
+        android:id="@+id/hint_message2"
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        android:text="@string/hint_message" />
+
+    <LinearLayout
+        style="?android:attr/buttonBarStyle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/buttonOk"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="8dp"
+            android:layout_weight="1"
+            android:text="@string/button_ok" />
+
+        <Button
+            android:id="@+id/buttonCheck"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/button_check" />
+
+    </LinearLayout>
+
+</LinearLayout>

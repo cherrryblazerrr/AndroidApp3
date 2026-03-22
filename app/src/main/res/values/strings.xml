@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Lab3</string>
+    <string name="search_author">Оберіть, серед запропонованих, автора, книги якого ви бажаєте знайти</string>
+    <string name="hint_message">*Для того, щоб переглянути результати пошуку, натисніть кнопку “Відкрити”</string>
+    <string name="button_ok">OK</string>
+    <string name="button_check">Відкрити</string>
+    <string name="success_message">Дані успішно збережено!</string>
+</resources>
